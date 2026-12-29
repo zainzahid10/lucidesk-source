@@ -1,8 +1,14 @@
 # Lucidesk
 
+![Lucidesk](docs/thumbnail.jpg)
+
 A different desktop for Windows 10 and 11, written in Rust: its own wallpaper, glass icons, its own bar, search, panels and file manager, and an assistant that runs on your own computer. One program under 2 MB, no browser engine, no account, no ads.
 
 It runs on top of Windows and uses only its documented interfaces; none of its code is copied. One press gives your Windows back as it was.
+
+**See it in 53 seconds** (with sound):
+
+https://github.com/user-attachments/assets/07f66515-340f-49d6-ae1b-d32a76e6f234
 
 ![The desktop](docs/desktop.png)
 
